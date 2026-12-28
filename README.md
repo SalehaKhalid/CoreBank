@@ -52,6 +52,6 @@ This project was developed to practice frontend development, JavaScript function
 **Saleha Khalid**
 
 - GitHub: https://github.com/SalehaKhalid
-- LinkedIn: https://www.linkedin.com/in/saleha-khalid-b7a837326
+- LinkedIn: https://lnkd.in/p/daRWz5gy
 
 
