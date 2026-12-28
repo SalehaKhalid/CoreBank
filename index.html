@@ -1,0 +1,1264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CoreBank - Digital Banking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+               <span class="logo-box">C</span>CoreBank
+            </a>
+            <nav class="nav-menu">
+                <a href="#home" class="nav-link active">Projects</a>
+                <a href="#offer" class="nav-link">Products</a>
+                <a href="#app" class="nav-link">Community</a>
+                <a href="#credit" class="nav-link">Company</a>
+                <a href="#contact" class="nav-link">Contact</a>
+           </nav>
+           <button class="theme-toggle-btn" id="themeToggle"><i class="fa-solid fa-moon"></i></button>
+            <div class="nav-buttons">
+               <button type="button" class="auth-submit" onclick="openLogin()">Log in</button>
+               <button type="button" class="auth-submit" onclick="openSignup()">Sign up</button>
+           </div>
+           <button class="menu-open" id="menu-open-button"><i class="fa-solid fa-bars"></i></button>
+           <button class="menu-close" id="menu-close-button"><i class="fa-solid fa-xmark"></i></button>
+       </div>
+   </header>
+   <main>
+   <section class="hero" id="home">
+        <div class="hero-container">
+            <div class="hero-content reveal-left">
+                <p class="small-heading">
+                    DIGITAL BANKING
+                </p>
+                <h1>Smart Banking<br>Management System<br>
+                   <span class="gradient-text">work</span>
+                   <span class="moving-dash"></span>
+                </h1>
+                <p class="hero-description">
+                   Manage customers, accounts, transactions and loans
+                   through one simple and secure banking platform. 
+                </p>
+                <button onclick="openSignup()" class="primary-btn">Try for free
+                    <span><i class="fa-solid fa-arrow-right"></i></span>
+                </button>
+                <div class="hero-bottom">
+                    <div class="users">
+                        <div class="avatars">
+                            <div class="avatars">
+                                <span>🧕</span>
+                                <span>🤵‍♂️</span>
+                                <span>🧕</span>
+                           </div>
+                        </div>
+                        <div>
+                            <strong>10.2k+</strong>
+                            <small>trusted users</small>
+                       </div>
+                    </div>
+                    <div class="hero-stats">
+                       <div>
+                           <strong class="counter" data-target="16">0</strong>
+                           <small>Years</small>
+                       </div>
+                       <div>
+                           <strong class="counter" data-target="250">0</strong>
+                           <small>Projects</small>
+                       </div>
+                       <div>
+                           <strong class="counter" data-target="10.2">0</strong>
+                           <small>Users</small>
+                       </div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-card-area reveal-right">
+                <div class="credit-card card-one floating-card">
+                    <div class="card-top">
+                       <span>VISA</span>
+                       <span><i class="fa-solid fa-circle-dot"></i></span>
+                   </div>
+                   <div class="card-number">
+                       1253 5432 3921 3088
+                   </div>
+                   <div class="card-bottom">
+                       <span>Zahra Muhammad</span>
+                       <span>09/24</span>
+                   </div>
+               </div>
+                <div class="credit-card card-two floating-card">
+                    <div class="card-top">
+                      <span>VISA</span>
+                      <span><i class="fa-solid fa-circle-dot"></i></span>
+                    </div>
+                    <div class="card-number">
+                       1253 5432 3921 3049
+                    </div>
+                    <div class="card-bottom">
+                       <span>Sarah Ahmed</span>
+                       <span>08/27</span>
+                   </div>
+               </div>
+               <div class="circle-decoration"></div>
+               <div class="curved-line">
+                   <span></span>
+                   <span></span>
+                   <span></span>
+               </div>
+            </div>
+        </div>
+   </section>
+   <section class="brands reveal">
+       <div class="brand-item">Petal</div>
+       <div class="brand-item">Rakuten</div>
+       <div class="brand-item">VISA</div>
+       <div class="brand-item">DELL</div>
+       <div class="brand-item">Upwork</div>
+   </section>
+   <section class="offer section" id="offer">
+       <div class="section-heading reveal">
+           <h2>What do we offer?</h2>
+           <p>Since 2013, we've guided millions of global
+            users on their digital assets journey.
+           </p>
+       </div>
+       <div class="offer-grid">
+           <div class="offer-card reveal">
+               <div class="offer-icon shield">
+                  <i class="fa-solid fa-check"></i>
+               </div>
+               <h3>Security Guarantee</h3>
+               <p>Your data and funds will be securely protected.</p>
+           </div>
+           <div class="offer-card reveal">
+               <div class="offer-icon pie">
+                  <i class="fa-solid fa-circle-dot"></i>
+               </div>
+               <h3>Investing</h3>
+               <p>Grow your money with safe and smart investments.</p>
+           </div>
+           <div class="offer-card reveal">
+               <div class="offer-icon pause">
+                ||
+               </div>
+               <h3>Multiple Method</h3>
+               <p>Choose multiple methods for your financial needs.</p>
+           </div>
+       </div>
+       <div class="black-feature reveal">
+           <div>
+              <p class="small-heading">SMART BANKING</p>
+              <h2>Manage your money<br>in one place.</h2>
+              <p>Everything you need to manage your digital finance easily.</p>
+              <button class="primary-btn">Get Started →</button>
+           </div>
+           <div class="mini-card floating-card">
+                <span>VISA</span>
+                <strong>1253 5432</strong>
+                <small>Zahra Muhammad</small>
+           </div>
+       </div>
+   </section>
+   <section class="staff-section reveal">
+       <div class="staff-heading">
+           <p>BANKING TEAM</p>
+           <h2>Our Staff & Employees</h2>
+           <span>Meet the professionals behind our banking operations</span>
+       </div>
+       <div class="staff-grid">
+           <div class="staff-card">
+               <div class="staff-icon">👔</div>
+               <h3>General Manager</h3>
+               <p>Oversees overall bank operations smoothly.</p>
+               <button onclick="showStaff('General Manager')">
+                   View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">🏢</div>
+               <h3>Branch Manager</h3>
+               <p>Manages daily branch activities efficiently.</p>
+               <button onclick="showStaff('Branch Manager')">
+                  View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">💼</div>
+               <h3>Banking Officers</h3>
+               <p>Handles core banking transactions</p>
+                <button onclick="showStaff('Banking Officer')">
+                   View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">💰</div>
+               <h3>Cashiers</h3>
+               <p>Manages cash deposits & withdrawls</p>
+               <button onclick="showStaff('Cashier')">
+                 View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">🤝</div>
+               <h3>Customer Officers</h3>
+               <p>Assists customers with account needs</p>
+               <button onclick="showStaff('Customer Officer')">
+                   View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">💻</div>
+               <h3>IT & Security Staff</h3>
+               <p>Ensures system & data security fully.</p>
+               <button onclick="showStaff('IT & Security Staff')">
+                View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">📞</div>
+                <h3>Customer Service Officers</h3>
+                <p>Provides support & query resolution</p>
+                <button onclick="showStaff('Customer Service Officer')">
+                   View Staff →
+               </button>
+           </div>
+           <div class="staff-card">
+               <div class="staff-icon">👥</div>
+               <h3>HR & Administration</h3>
+               <p>Manages staff & office operations daily.</p>
+               <button onclick="showStaff('HR & Administration Staff')">
+                  View Staff →
+               </button>
+           </div>
+       </div>
+   </section>
+   <div class="staff-overlay" id="staffOverlay">
+    <div class="staff-modal">
+        <button class="close-staff" onclick="closeStaff()">
+            ✕
+        </button>
+        <h2 id="staffTitle"></h2>
+        <div id="staffContent"></div>
+    </div>
+   </div>
+  <section class="system-management section" id="management">
+      <div class="section-heading reveal">
+           <p>SYSTEM MANAGEMENT</p>
+           <h2>Manage Banking Operations</h2>
+       </div>
+     <div class="management-grid">
+       <div class="management-card reveal">
+           <div class="management-icon">
+               <i class="fa-solid fa-users"></i>
+           </div>
+           <h3>Customer<br> Management</h3>
+           <p>Manage customer accounts and personal information.</p>
+           <button class="management-btn" data-action="customer">View Customers
+               <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+       <div class="management-card reveal">
+           <div class="management-icon">
+               <i class="fa-solid fa-money-bill-transfer"></i>
+           </div>
+           <h3>Transaction<br> Management</h3>
+           <p>Monitor deposits, withdrawals and transfers.</p>
+           <button class="management-btn" data-action="transaction"> View Transactions
+               <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+       <div class="management-card reveal">
+           <div class="management-icon">
+               <i class="fa-solid fa-file-invoice-dollar"></i>
+           </div>
+           <h3>Loan<br> Management</h3>
+           <p>Track loans, payments and application status.</p>
+           <button class="management-btn" data-action="loan">Manage Loans
+               <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+       <div class="management-card reveal">
+           <div class="management-icon">
+              <i class="fa-solid fa-wallet"></i>
+           </div>
+           <h3>Account<br> Management</h3>
+           <p>Create, update and manage customer accounts.</p>
+           <button class="management-btn" data-action="account"> Manage Accounts
+               <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+       <div class="management-card reveal">
+           <div class="management-icon">
+               <i class="fa-solid fa-shield-halved"></i>
+           </div>
+           <h3>Security<br> Management</h3>
+           <p>Protect accounts and monitor banking security.</p>
+           <button class="management-btn" data-action="security">Security Center
+               <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+       <div class="management-card reveal">
+           <div class="management-icon">
+               <i class="fa-solid fa-chart-column"></i>
+           </div>
+           <h3>Reports &<br> Analytics</h3>
+           <p>View banking reports and financial statistics.</p>
+           <button class="management-btn" data-action="report">View Reports
+              <i class="fa-solid fa-arrow-right"></i>
+           </button>
+       </div>
+     </div> 
+    </section>
+  <section class="credit-section section" id="credit">
+        <div class="credit-container">
+            <div class="credit-text reveal-left">
+               <p class="small-heading">FIND THE PERFECT</p>
+               <h2>Find the<span>Perfect</span><br>Credit Card </h2>
+               <div class="asterisk">
+                  <i class="fa-solid fa-asterisk"></i>
+               </div>
+               <div class="store-buttons">
+                   <button onclick="window.open('https://www.apple.com/app.store/', '_blank')"><i class="fa-brands fa-apple"></i> App Store</button>
+                   <button onclick="window.open('https://play.google.com/store', '_blank')"><i class="fa-solid fa-play"></i> Google Play</button>
+               </div>
+           </div>
+           <div class="phone-wrapper reveal">
+               <div class="phone">
+                   <div class="phone-top">
+                       <span>9:41</span>
+                       <span>
+                           <i class="fa-solid fa-circle"></i>
+                           <i class="fa-solid fa-circle"></i>
+                           <i class="fa-solid fa-circle"></i>
+                        </span>
+                   </div>
+                   <div class="phone-title">
+                       Card
+                   </div>
+                   <div class="phone-card">
+                       <span>VISA</span>
+                       <strong>1253 5432 3921</strong>
+                       <small>Zahra Muhammad</small>
+                   </div>
+                   <div class="phone-balance">
+                       <small>Total Spending</small>
+                       <strong>$1050.99</strong>
+                   </div>
+                   <div class="phone-menu">
+                       <span>Refresh</span>
+                       <span>Top up</span>
+                   </div>
+                </div>
+            </div>
+            <div class="credit-right reveal-right">
+               <h3>Easy Way to
+                <span>Manage your Finance</span>
+               </h3>
+               <button onclick="openCardModal()" class="primary-btn">
+                  Create New Card →
+               </button>
+           </div>
+       </div>
+   </section>
+   <div id="cardModal" class="card-modal-overlay">
+        <div class="card-modal-box">
+            <span class="card-close-btn" onclick="closeCardModal()">&times;</span>
+            <div id="formView">
+               <h2>Card Application</h2>
+               <form id="cardForm" onsubmit="submitCardForm(event)">
+                   <label>Full Name</label>
+                   <input type="text" id="fullName" required>
+                   <label>CNIC Number</label>
+                   <input type="text" id="cnic" placeholder="42101-1234567-1" maxlength="15" required>
+                   <label>Date of Birth</label>
+                   <input type="date" id="dob" required>
+                   <label>Phone Number</label>
+                   <input type="tel" id="phone" placeholder="03XX-XXXXXXX" required>
+                   <label>Email Address</label>
+                   <input type="email" id="email" required>
+                   <label>Monthly Income</label>
+                   <input type="number" id="income" placeholder="e.g. 50000" required>
+                   <label>Employment Status</label>
+                   <select id="employment" required>
+                       <option value="">Select</option>
+                       <option>Employed</option>
+                       <option>Self-Employed</option>
+                       <option>Student</option>
+                       <option>Unemployed</option>
+                   </select>
+                   <label>Card Type</label>
+                   <select id="cardType" required>
+                       <option value="">Select</option>
+                       <option>Debit Card</option>
+                       <option>Credit Card</option>
+                       <option>PayPak</option>
+                   </select>
+                   <label>Home Address</label>
+                   <textarea id="address" required></textarea>
+                   <label class="checkbox-label">
+                       <input type="checkbox" id="terms" required>
+                       I agree to the Terms & Conditions.
+                   </label>
+                   <button type="submit" class="card-submit-btn">Submit Application</button>
+               </form>
+           </div>
+           <div id="successView" class="card-success-view" style="display:none;">
+               <div class="card-success-icon">✓</div>
+               <h2>Application Successful!</h2>
+               <p>Your card application has been submitted.</p>
+               <p>After the card is created, a confirmation email will be sent to <b id="userEmailShow"></b>.</p>
+               <button class="card-submit-btn" onclick="closeCardModalAndReset()">Done</button>
+           </div>
+       </div>
+   </div>
+   <section class="select-card  reveal">
+    <h2 id="title">Select a Card</h2>
+    <div class="row-cards">
+         <div class="card debit" onclick="openCardModal()">
+            <div class="card-top">
+                <div class="bank-name">
+                    <span class="logo-box">C</span>
+                    <span>Core Bank</span>
+                </div>
+                <div class="card-brand">
+                    <strong>VISA</strong>
+                    <small>Debit</small>
+                </div>
+            </div>
+            <div class="card-middle">
+                <div class="chip-row">
+                    <div class="chip"></div>
+                    <i class="fa-solid fa-wifi contactless"></i>
+                </div>
+                <div class="cardnum">
+                    4057 7200 1234 5589
+                </div>
+            </div>
+            <div class="card-bottom">
+                <div class="card-holder">
+                    <small>CARD HOLDER</small>
+                    <span>SANA MALIK</span>
+                </div>
+                <div class="expiry">
+                    <small>VALID<br>THRU</small>
+                    <span>09/29</span>
+                </div>
+                <div class="visa-bottom">
+                    VISA
+                </div>
+            </div>
+        </div>
+            <div class="card credit" onclick="openCardModal()">
+            <div class="card-top">
+                <div class="bank-name">
+                    <span class="logo-box">C</span>
+                    <span>Core Bank</span>
+                </div>
+                <div class="card-brand">
+                    <strong>VISA</strong>
+                    <small>Credit</small>
+                </div>
+            </div>
+            <div class="card-middle">
+                <div class="chip-row">
+                    <div class="chip"></div>
+                    <i class="fa-solid fa-wifi contactless"></i>
+                </div>
+                <div class="cardnum">
+                    4004 7325 1269 0049
+                </div>
+            </div>
+            <div class="card-bottom">
+                <div class="card-holder">
+                    <small>CARD HOLDER</small>
+                    <span>Ali Hamza</span>
+                </div>
+                <div class="expiry">
+                    <small>VALID<br>THRU</small>
+                    <span>09/29</span>
+                </div>
+                <div class="visa-bottom">
+                    VISA
+                </div>
+            </div>
+        </div>
+            <div class="card paypak" onclick="openCardModal()">
+            <div class="card-top">
+                <div class="bank-name">
+                    <span class="logo-box">C</span>
+                    <span>Core Bank</span>
+                </div>
+                <div class="card-brand">
+                    <strong>PayPak</strong>
+                    <small>Pakistan</small>
+                </div>
+            </div>
+            <div class="card-middle">
+                <div class="chip-row">
+                    <div class="chip"></div>
+                    <i class="fa-solid fa-wifi contactless"></i>
+                </div>
+                <div class="cardnum">
+                    5343 9800 1774 54322
+                </div>
+            </div>
+            <div class="card-bottom">
+                <div class="card-holder">
+                    <small>CARD HOLDER</small>
+                    <span>Hamas Ali</span>
+                </div>
+                <div class="expiry">
+                    <small>VALID<br>THRU</small>
+                    <span>09/29</span>
+                </div>
+                <div class="visa-bottom">
+                    PayPak
+                </div>
+            </div>
+        </div>
+   </section>
+   <section class="app-section section" id="app">
+       <div class="section-heading reveal">
+          <h2>Easy to use mobile app</h2>
+          <p>Support on Android and iOS.</p>
+       </div>
+       <div class="app-cards">
+          <div class="app-card blue reveal">
+               <span>Visa</span>
+               <strong>Support</strong>
+               <small>1253 5432 3921</small>
+           </div>
+           <div class="app-card black reveal">
+               <span>Always</span>
+               <strong>Design</strong>
+               <small>VISA</small>
+           </div>
+           <div class="app-card gradient reveal">
+               <span>VISA</span>
+               <strong>Always</strong>
+               <small>1253 5432 3921</small>
+           </div>
+       </div>
+   </section>
+   <section class="calculator reveal">
+       <div class="loantabs">
+           <div class="loan-tab" data-loan="home">Home Loan</div>
+           <div class="loan-tab active" data-loan="vehicle">Vehicle loan</div>
+           <div class="loan-tab" data-loan="personal">Personal loan</div>
+           <div class="loan-tab" data-loan="education">Education loan</div>
+           <div class="loan-tab" data-loan="mortgage">Mortgage Loan</div>
+       </div>
+       <div class="content">
+           <div class="left">
+               <h4>Loan Calculator</h4>
+               <h1>FlexibleOnline Loan Calculator</h1>
+               <p>Estimate your loan payments quickly & easily with our calculator.</p>
+               <div class="faq">
+                   <span>?</span>
+                   <div>Loan Questions? Check Our<a href="#">Faq's</a>Page.</div>
+               </div>
+           </div>
+           <div class="middle">
+              <div class="field">
+                   <div class="field-top"><span>Loan Amount</span><span id="loanAmtVal">$50000</span></div>
+                   <div class="slider-box">
+                      <div class="slider-label"><span>$50,000</span><span>$2.5million</span></div>
+                      <input type="range" id="loanAmt" min="50000" max="2500000" value="50000">
+                   </div>
+               </div>
+               <div class="field">
+                   <div class="field-top"><span>Loan Term (Years)</span><span id="termVal">20</span></div>
+                   <div class="slider-box">
+                      <div class="slider-label"><span>20 Years</span><span>40 Years</span></div>
+                      <input type="range" id="term" min="20" max="40" value="20">
+                   </div>
+               </div>
+               <div class="field">
+                   <div class="field-top"><span>Interest Rate</span><span id="rateVal">8.5%</span></div>
+                   <div class="slider-box">
+                      <div class="slider-label"><span>6%</span><span>18%</span></div>
+                      <input type="range" id="rate" min="6" max="18" step="0.1" value="8.5">
+                   </div>
+               </div>
+           </div>
+           <div class="right">
+              <div class="result-box">
+                   <div class="label">Monthly EMI</div>
+                   <div class="amount" id="emiVal">$4,340.00</div>
+                   <button class="apply-btn">Apply Online</button>
+               </div>
+               <div class="interest-amount">
+                   <span class="dot"> <i class="fa-solid fa-circle-dollar-to-slot"></i></span>
+                   <div>Interest Amount<strong id="interestVal">$541,388</strong></div>
+               </div>
+           </div>
+       </div>
+   </section>
+   <section class="testimonial section">
+        <div class="section-heading reveal">
+           <p>What our clients are</p>
+           <h2>saying about us!</h2>
+       </div>
+       <div class="testimonial-grid">
+           <div class="testimonial-card reveal">
+               <span class="quote">“</span>
+               <p>
+                   Great service and very helpful.
+                   Everything is simple and easy to understand.
+                </p>
+               <strong>Hafsa Khan</strong>
+           </div>
+           <div class="testimonial-card reveal">
+               <span class="quote">“</span>
+               <p>
+                  The interface is clean and highly responsive. I really 
+                  enjoy using this platform.
+                </p>
+                <strong>Waleed Khan</strong>
+           </div>
+           <div class="testimonial-card reveal">
+                <span class="quote">“</span>
+                <p>
+                   I am fully satisfied with the service and recommend 
+                   it to everyone.
+               </p>
+               <strong>Amna Ahmed</strong>
+           </div>
+       </div>
+   </section>    
+   <section class="bank-stats reveal">
+    <div class="stat-box">
+        <div class="stat-icon">
+            <i class="fa-solid fa-users"></i>
+        </div>
+        <h2 class="counter" data-target="8500">0</h2>
+        <div class="stat-line"></div>
+        <p>Happy Customers World Wide.</p>
+    </div>
+    <div class="stat-box">
+        <div class="stat-icon">
+            <i class="fa-solid fa-arrows-rotate"></i>
+        </div>
+        <h2 class="counter" data-target="500000">0</h2>
+        <div class="stat-line"></div>
+        <p>Transactions Processed Daily.</p>
+    </div>
+    <div class="stat-box">
+        <div class="stat-icon">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+        <h2 class="counter" data-target="10000">0</h2>
+        <div class="stat-line"></div>
+        <p>ATMs and Branches Globally.</p>
+    </div>
+    <div class="stat-box">
+        <div class="stat-icon">
+            <i class="fa-solid fa-building-columns"></i>
+        </div>
+        <h2 class="counter" data-target="50">0</h2>
+        <div class="stat-line"></div>
+        <p>Years of Trusted Banking Service.</p>
+    </div>
+   </section>
+   <section class="faq section">
+       <div class="section-heading reveal">
+          <h2> Frequently Asked Questions</h2>
+       </div>
+       <div class="faq-container">
+          <div class="faq-item">
+               <button class="faq-question">
+                  Is CoreBank secure?
+                  <span>+</span>
+              </button>
+              <div class="faq-answer">
+                   <p>
+                      Yes. We use modern security systems
+                      to protect your account and financial data.
+                   </p>
+               </div>
+           </div>
+           <div class="faq-item">
+               <button class="faq-question">
+                  Can I create a virtual card?
+                  <span>+</span>
+               </button>
+               <div class="faq-answer">
+                   <p>
+                       Yes, you can create and manage
+                       virtual cards directly from the app.
+                   </p>
+               </div>
+           </div>
+           <div class="faq-item">
+               <button class="faq-question">
+                   Does the app work on Android and iOS?
+                   <span>+</span>
+               </button>
+               <div class="faq-answer">
+                   <p>
+                      Yes, the application supports
+                      both Android and iOS devices.
+                   </p>
+               </div>
+           </div>
+       </div>
+   </section>
+   <footer class="footer" id="contact">
+       <div class="footer-container">
+           <div class="footer-brand">
+               <a href="#" class="logo">
+                  <span class="logo-box">C</span>
+                  CoreBank
+                </a>
+                <p> Digital banking made for digital works.</p>
+                <div class="socials">
+                    <span>●</span>
+                    <span>●</span>
+                    <span>●</span>
+               </div>
+           </div>
+           <div class="footer-column">
+              <h4>About us</h4>
+              <a href="#">About</a>
+              <a href="#">Features</a>
+              <a href="#">Security</a>
+           </div>
+           <div class="footer-column">
+              <h4>Products</h4>
+              <a href="#">Cards</a>
+              <a href="#">Payments</a>
+              <a href="#">Investments</a>
+           </div>
+           <div class="footer-column">
+               <h4>Useful Links</h4>
+               <a href="#">Help Center</a>
+               <a href="#">Privacy</a>
+               <a href="#">Terms</a>
+           </div>
+       </div>
+       <div class="footer-bottom">
+          © 2026 CoreBank. All rights reserved.
+       </div>
+   </footer>
+   </main>
+    <div class="management-modal" id="managementModal">
+        <div class="modal-box">
+            <button class="modal-close" id="modalClose">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <h2 id="modalTitle">Management</h2>
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+   <div id="signupModal" class="auth-modal">
+        <div class="auth-box" id="signupForm">
+            <span class="close-btn" onclick="closeSignup()">&times;</span>
+            <div class="auth-left">
+                <span class="logo-box">C</span>
+                <h1>Banking made<br>simple & secure.</h1>
+                <p>Create your CoreBank account and manage your finances easily.</p>
+            </div>
+            <div class="auth-right">
+                <h2>Create Account</h2>
+                <p class="auth-subtitle">Start your digital banking journey</p>
+                <input type="text" id="suName" placeholder="Full Name">
+                <input type="text" id="suCnic" placeholder="CNIC">
+                <input type="email" id="suEmail" placeholder="Email Address">
+                <input type="tel" id="suPhone" placeholder="Phone Number">
+                <select id="suAccountType">
+                    <option value="">Select Account Type</option>
+                    <option value="Savings">Savings Account</option>
+                    <option value="Current">Current Account</option>
+                </select>
+                <input type="password" id="suPassword" placeholder="Password">
+                <input type="password" id="suConfirmPassword" placeholder="Confirm Password">
+                <button class="auth-submit" onclick="handleSignup()">
+                   Create Account
+                </button>
+                <p class="auth-switch">Already have an account?
+                <button onclick="closeSignup(); openLogin();">Log in</button>
+                </p>
+           </div>
+       </div>
+       <div class="success-card" id="signupSuccessCard">
+            <div class="success-icon">✓</div>
+            <h3 id="signupSuccessTitle">Account Created!</h3>
+            <p id="signupSuccessMsg"></p>
+            <button class="auth-submit" onclick="closeSignup()">Continue</button>
+        </div>
+    </div>
+    <div id="loginModal" class="auth-modal">
+        <div class="auth-box" id="loginForm">
+            <span class="close-btn" onclick="closeLogin()">&times;</span>
+            <div class="auth-left">
+                <span class="logo-box">C</span>
+                <h1>Welcome<br>back.</h1>
+                <p>Securely access your CoreBank account.</p>
+            </div>
+            <div class="auth-right">
+               <h2>Welcome Back</h2>
+               <p class="auth-subtitle">Login to your account</p>
+               <input type="email" id="liEmail" placeholder="Email Address">
+               <input type="password" id="liPassword" placeholder="Password">
+               <button type="button" class="auth-submit" onclick="handleLogin()">
+                   Log In
+               </button>
+               <p id="loginMsg"></p>
+               <p class="auth-switch">
+                   Don't have an account?
+                   <button type="button" onclick="closeLogin(); openSignup();">
+                       Sign up
+                   </button>
+               </p>
+           </div>
+       </div>
+       <div class="success-card" id="loginSuccessCard">
+            <div class="success-icon">✓</div>
+            <h3>Login Successful!</h3>
+            <p>Welcome back to CoreBank.</p>
+            <button class="auth-submit" onclick="closeLogin()">
+               Continue
+            </button>
+       </div>
+   </div>
+   <section id="dashboardPage" class="dashboard-page">
+        <aside class="dashboard-sidebar">
+            <div class="dashboard-logo">
+                <span class="logo-box">C</span>
+                CoreBank
+            </div>
+            <nav class="dashboard-menu">
+                <button class="dashboard-link active" onclick="showDashboardSection('dashboardHome', this)">
+                   <i class="fa-solid fa-house"></i>
+                   <span>Dashboard</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('customersManagmentDashboard', this)">
+                   <i class="fa-solid fa-users"></i>
+                   <span>Customers</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('accountDashboard', this)">
+                   <i class="fa-solid fa-wallet"></i>
+                   <span>Accounts</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('transactionDashboard', this)">
+                   <i class="fa-solid fa-money-bill-transfer"></i>
+                   <span>Transactions</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('loanDashboard', this)">
+                   <i class="fa-solid fa-file-invoice-dollar"></i>
+                   <span>Loans</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('cardDashboard', this)">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>Cards</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('reportDashboard', this)">
+                    <i class="fa-solid fa-chart-column"></i>
+                    <span>Reports</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('staffDashboard', this)">
+                   <i class="fa-solid fa-user-tie"></i>
+                   <span>Staff</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('securityDashboard', this)">
+                   <i class="fa-solid fa-shield-halved"></i>
+                   <span>Security</span>
+                </button>
+                <button class="dashboard-link" onclick="showDashboardSection('settingsDashboard', this)">
+                    <i class="fa-solid fa-gear"></i>
+                    <span>Settings</span>
+                </button>
+           </nav>
+           <button class="dashboard-logout" onclick="logoutDashboard()">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Logout
+           </button>
+       </aside>
+       <main class="dashboard-main">
+           <div class="dashboard-topbar">
+                <div>
+                   <h1 id="dashboardPageTitle">Dashboard</h1>
+                   <p>Welcome back to CoreBank Management System</p>
+                </div>
+                <div class="dashboard-user">
+                   <div class="notification-icon">
+                       <i class="fa-solid fa-bell"></i>
+                   </div>
+                   <div class="user-avatar">
+                       <i class="fa-solid fa-user"></i>
+                   </div>
+                   <div>
+                       <strong>Admin</strong>
+                       <small>Bank Administrator</small>
+                   </div>
+               </div>
+           </div>
+           <section id="dashboardHome"
+                class="dashboard-content active-dashboard">
+                    <div class="dashboard-welcome">
+                    <div>
+                        <p>COREBANK MANAGEMENT</p>
+                        <h2>Banking Overview</h2>
+                        <span>Monitor your banking operations from one place.</span>
+                   </div>
+               </div>
+               <div class="dashboard-stats">
+                    <div class="dashboard-stat-card">
+                       <div class="stat-card-icon">
+                           <i class="fa-solid fa-users"></i>
+                       </div>
+                       <div>
+                           <span>Total Customers</span>
+                           <h2 id="dashboardCustomers">0</h2>
+                       </div>
+                   </div>
+                   <div class="dashboard-stat-card">
+                        <div class="stat-card-icon">
+                           <i class="fa-solid fa-wallet"></i>
+                        </div>
+                        <div>
+                           <span>Total Accounts</span>
+                           <h2 id="dashboardAccounts">0</h2>
+                       </div>
+                   </div>
+                   <div class="dashboard-stat-card">
+                       <div class="stat-card-icon">
+                           <i class="fa-solid fa-money-bill-transfer"></i>
+                       </div>
+                       <div>
+                           <span>Transactions</span>
+                           <h2 id="dashboardTransactions">0</h2>
+                       </div>
+                   </div>
+                   <div class="dashboard-stat-card">
+                       <div class="stat-card-icon">
+                           <i class="fa-solid fa-file-invoice-dollar"></i>
+                       </div>
+                       <div>
+                           <span>Total Loans</span>
+                           <h2 id="dashboardLoans">0</h2>
+                       </div>
+                   </div>
+               </div>
+               <div class="dashboard-two-column">
+                    <div class="dashboard-panel">
+                        <div class="panel-heading">
+                            <h3>Bank Financial Summary</h3>
+                        </div>
+                        <div class="financial-row">
+                           <span>Total Balance</span>
+                            <strong id="dashboardBalance"> Rs. 0</strong>
+                        </div>
+                        <div class="financial-row">
+                            <span>Total Deposits</span>
+                            <strong id="dashboardDeposits"> Rs. 0</strong>
+                        </div>
+                        <div class="financial-row">
+                            <span>Total Withdrawals</span>
+                            <strong id="dashboardWithdrawals"> Rs. 0</strong>
+                       </div>
+                       <div class="financial-row">
+                            <span>Net Flow</span>
+                            <strong id="dashboardNetFlow">Rs. 0</strong>
+                        </div>
+                   </div>
+                   <div class="dashboard-panel">
+                        <div class="panel-heading">
+                           <h3>Loan Summary</h3>
+                        </div>
+                        <div class="financial-row">
+                            <span>Total Loans</span>
+                            <strong id="dashboardLoanTotal">0</strong>
+                       </div>
+                       <div class="financial-row">
+                            <span>Active Loans</span>
+                            <strong id="dashboardActiveLoans"> 0</strong>
+                       </div>
+                       <div class="financial-row">
+                            <span>Pending Loans</span>
+                            <strong id="dashboardPendingLoans"> 0</strong>
+                       </div>
+                   </div>
+              </div>
+           </section>
+           <section id="customersManagmentDashboard" class="dashboard-content">
+                <div class="dashboard-section-heading">
+                    <div>
+                       <p>BANKING MANAGEMENT</p>
+                       <h2>Customer Management</h2>
+                   </div>
+                   <span>Total Customers:
+                       <strong id="customerTotal"></strong>
+                   </span>
+               </div>
+               <div id="dashboardCustomerList" class="dashboard-data-grid"></div>
+           </section>
+           <section id="accountDashboard"class="dashboard-content">
+                <div class="dashboard-section-heading">
+                    <div>
+                       <p>BANKING MANAGEMENT</p>
+                       <h2>Account Management</h2>
+                   </div>
+                   <span> Total Accounts:
+                    <strong id="accountTotal"></strong>
+                   </span>
+               </div>
+               <div id="dashboardAccountList" class="dashboard-data-grid">
+               </div>
+           </section>
+           <section id="transactionDashboard" class="dashboard-content">
+                <div class="dashboard-section-heading">
+                   <div>
+                       <p>BANKING MANAGEMENT</p>
+                       <h2>Transaction Management</h2>
+                   </div>
+                   <span>Total Transactions:
+                    <strong id="transactionTotal"></strong>
+                   </span>
+               </div>
+               <div id="dashboardTransactionList" class="dashboard-data-grid"></div>
+           </section>
+           <section id="loanDashboard" class="dashboard-content">
+               <div class="dashboard-section-heading">
+                   <div>
+                        <p>BANKING MANAGEMENT</p>
+                        <h2>Loan Management</h2>
+                   </div>
+                   <span>Total Loans:
+                    <strong id="loanTotal"></strong>
+                   </span>
+               </div>
+               <div id="dashboardLoanList" class="dashboard-data-grid loan-dashboard-grid"></div>
+           </section>
+           <section id="cardDashboard" class="dashboard-content">
+                <div class="dashboard-section-heading">
+                    <div>
+                       <p>CARD SERVICES</p>
+                       <h2>Card Management</h2>
+                       <span>Manage customer debit, credit and PayPak cards.</span>
+                   </div>
+                   <button class="dashboard-primary-btn" onclick="openCardModal()">
+                      <i class="fa-solid fa-plus"></i>
+                       Create New Card
+                   </button>
+               </div>
+               <div class="dashboard-card-info">
+                    <div>
+                       <i class="fa-solid fa-credit-card"></i>
+                       <h3>Manage Your Cards</h3>
+                       <p>View card information, account connection, card type, expiry and card status.</p>
+                   </div>
+               </div>
+               <div class="card-stats">
+               <div class="card-stat">
+                   <h3>Active Cards</h3>
+                   <h2 id="activeCardCount">0</h2>
+               </div>
+               <div class="card-stat">
+                   <h3>Pending Cards</h3>
+                   <h2 id="pendingCardCount">0</h2>
+               </div>
+               <div class="card-stat">
+                   <h3>No Cards</h3>
+                   <h2 id="noCardCount">0</h2>
+               </div>
+               </div>
+               <div id="dashboardCardList" class="dashboard-bank-cards"></div>
+           </section>
+           <section id="reportDashboard" class="dashboard-content">
+                <div class="dashboard-section-heading">
+                    <div>
+                       <p>ANALYTICS</p>
+                       <h2>Reports & Analytics</h2>
+                    </div>
+               </div>
+               <div id="dashboardReportList" class="report-dashboard-grid"></div>
+           </section>
+           <section id="staffDashboard" class="dashboard-content">
+                <div class="dashboard-section-heading">
+                    <div>
+                       <p>BANKING TEAM</p>
+                       <h2>Staff Management</h2>
+                    </div>
+                    <span>Total Employees:
+                      <strong id="staffTotal"></strong>
+                    </span>
+               </div>
+               <div class="dashboard-staff-grid">
+                    <button onclick="showStaff('General Manager')">
+                       <i class="fa-solid fa-user-tie"></i>
+                       General Manager
+                    </button>
+                    <button onclick="showStaff('Branch Manager')">
+                       <i class="fa-solid fa-building"></i>
+                       Branch Manager
+                    </button>
+                    <button onclick="showStaff('Banking Officer')">
+                       <i class="fa-solid fa-briefcase"></i>
+                       Banking Officers
+                   </button>
+                   <button onclick="showStaff('Cashier')">
+                       <i class="fa-solid fa-money-bill"></i>
+                       Cashiers
+                   </button>
+                   <button onclick="showStaff('Customer Officer')">
+                       <i class="fa-solid fa-user-group"></i>
+                       Customer Officers
+                    </button>
+                    <button onclick="showStaff('IT & Security Staff')">
+                       <i class="fa-solid fa-laptop"></i>
+                       IT & Security
+                    </button>
+                    <button onclick="showStaff('Customer Service Officer')">
+                       <i class="fa-solid fa-headset"></i>
+                       Customer Service
+                    </button>
+                    <button onclick="showStaff('HR & Administration Staff')">
+                       <i class="fa-solid fa-users-gear"></i>
+                       HR & Administration
+                    </button>
+               </div>
+           </section>
+           <section id="securityDashboard"
+                 class="dashboard-content">
+            <div class="dashboard-section-heading">
+                <div>
+                    <p>SECURITY CENTER</p>
+                    <h2>Security Management</h2>
+                </div>
+            </div>
+            <div id="dashboardSecurityList"
+                 class="dashboard-data-grid">
+            </div>
+           </section>
+           <section id="settingsDashboard" class="dashboard-content">
+            <div class="dashboard-section-heading">
+                <div>
+                    <p>ACCOUNT SETTINGS</p>
+                    <h2>Settings</h2>
+                    <span>
+                        Manage your banking preferences and security.
+                    </span>
+                </div>
+            </div>
+            <div class="settings-dashboard-grid">
+                <div class="dashboard-setting-card">
+                    <div class="setting-dashboard-icon">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <div>
+                        <h3>Profile Settings</h3>
+                        <p>Manage your name, email and phone number.</p>
+                    </div>
+                    <button onclick="openSetting('profile')">
+                        Manage
+                    </button>
+                </div>
+                <div class="dashboard-setting-card">
+                    <div class="setting-dashboard-icon">
+                        <i class="fa-solid fa-shield-halved"></i>
+                    </div>
+                    <div>
+                        <h3>Security</h3>
+                        <p> Manage password, 2FA and login alerts.</p>
+                    </div>
+                    <button onclick="openSetting('security')">
+                        Manage
+                    </button>
+                </div>
+                <div class="dashboard-setting-card">
+                    <div class="setting-dashboard-icon">
+                        <i class="fa-solid fa-bell"></i>
+                    </div>
+                    <div>
+                        <h3>Notifications</h3>
+                        <p> Manage transaction and card notifications.</p>
+                    </div>
+                    <button onclick="openSetting('notifications')">
+                        Manage
+                    </button>
+                </div>
+                <div class="dashboard-setting-card">
+                    <div class="setting-dashboard-icon">
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+                    <div>
+                        <h3>Preferences</h3>
+                        <p> Manage language, currency and display options.</p>
+                    </div>
+                    <button onclick="openSetting('preferences')">
+                        Manage
+                    </button>
+                </div>
+            </div>
+            <div id="dashboardSettingDetails"
+                 class="dashboard-setting-details">
+                <h3 id="dashboardSettingTitle"></h3>
+                <div id="dashboardSettingBody"></div>
+            </div>
+           </section>
+       </main>
+   </section>
+   <div id="customerDashboard" class="customer-dashboard">
+        <aside class="customer-sidebar">
+            <h2>CoreBank</h2>
+            <nav class="customer-nav">
+                <button class="customer-nav-link active" onclick="showCustomerSection('dashboard', this)">
+                   <i class="fa-solid fa-house"></i>
+                   <span>Dashboard</span>
+                </button>
+                <button class="customer-nav-link" onclick="showCustomerSection('accounts', this)">
+                   <i class="fa-solid fa-wallet"></i>
+                   <span>Accounts</span>
+               </button>
+               <button class="customer-nav-link" onclick="showCustomerSection('transactions', this)">
+                   <i class="fa-solid fa-money-bill-transfer"></i>
+                   <span>Transactions</span>
+               </button>
+               <button class="customer-nav-link" onclick="showCustomerSection('transfer', this)">
+                   <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                   <span>Transfer</span>
+               </button>
+               <button class="customer-nav-link" onclick="showCustomerSection('cards', this)">
+                    <i class="fa-solid fa-credit-card"></i>
+                    <span>Cards</span>
+               </button>
+               <button class="customer-nav-link" onclick="showCustomerSection('loans', this)">
+                   <i class="fa-solid fa-file-invoice-dollar"></i>
+                   <span>Loans</span>
+               </button>
+               <button class="customer-nav-link" onclick="showCustomerSection('settings', this)">
+                   <i class="fa-solid fa-gear"></i>
+                   <span>Settings</span>
+               </button>
+           </nav>
+           <button id="customerLogout">Logout</button>
+       </aside>
+       <main class="customer-main">
+           <header class="customer-topbar">
+                <div>
+                   <p>Welcome back,</p>
+                   <h2>Ali Khan</h2>
+                </div>
+                <div>
+                   <button><i class="fa-solid fa-bell"></i></button>
+                   <button><i class="fa-solid fa-moon"></i></button>
+                </div>
+           </header>
+           <section class="customer-content" id="customerContent">
+          </section>
+       </main>
+   </div>
+   <script src="script.js" defer></script>
+</body>
+</html>   
